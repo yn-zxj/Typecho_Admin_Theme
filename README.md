@@ -1,3 +1,5 @@
+
+
 ## Typecho后台主题——Purple
 
 &emsp;&emsp;**目前**：因为是大改，所以一般插件页面的布局是根据原版做的，和此套主题不搭配，需要自己改改！
@@ -42,11 +44,10 @@ Typecho_Admin_Theme：[Github](https://github.com/yn-zxj/Typecho_Admin_Theme)
 
 &emsp;&emsp;下载本全部文件，解压至admin目录选择全部覆盖。建议新建admin目录并解压到内，重命名原admin目录，作为备份。
 
-**&emsp;&emsp; var**→**Widget**→**Menu.php**  [  将git包中 **var** 目录下的 **Menu.php**替换  ]
+**var/Widget/Menu.php**  [  将 git 包中的 `var/Widget/Menu.php` 替换原文件  ]
 
 
 
 六、结束语
 -----
 &emsp;&emsp;本主题的适配花的时间也不算太多，假如在使用过程中发现错误或者有什么好的建议，欢迎留言或者到github提交issues。最后如果你觉得此模板还不错，不妨推荐给其他人!
-
